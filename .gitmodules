@@ -1,3 +1,3 @@
-[submodule "repo-core-spec"]
-	path = repo-core-spec
-	url = https://github.com/phamthinh12/repo-core-spec
+[submodule "spec"]
+	path = spec
+	url = https://github.com/phamthinh12/repo-core-spec.git
